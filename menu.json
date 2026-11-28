@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "source": "https://gideonsbakehouse.com/bakery-menu/",
   "items": [
     {
@@ -442,6 +442,27 @@
       "type": "cookie",
       "image": "https://i0.wp.com/gideonsbakehouse.com/wp-content/uploads/2020/02/CC02sm.png?resize=700%2C654&ssl=1",
       "first_seen": "2026-11-23"
+    },
+    {
+      "id": "cake-kris-kringle-cake-slice",
+      "name": "Kris Kringle Cake Slice",
+      "type": "cake",
+      "image": "https://i0.wp.com/gideonsbakehouse.com/wp-content/uploads/2026/11/Kris-Kringle-Cake.webp?resize=1080%2C1350&ssl=1",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "cake-the-krampus-cake",
+      "name": "The Krampus Cake",
+      "type": "cake",
+      "image": "https://i0.wp.com/gideonsbakehouse.com/wp-content/uploads/2023/11/KrampusCake1.jpg?resize=1080%2C1350&ssl=1",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "cake-lemon-gingerbread-cake",
+      "name": "Lemon Gingerbread Cake",
+      "type": "cake",
+      "image": "https://i0.wp.com/gideonsbakehouse.com/wp-content/uploads/2026/11/Lemon-Gingerbread-Cake.webp?resize=1023%2C1280&ssl=1",
+      "first_seen": "2026-11-28"
     }
   ]
 }
