@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "source": "https://gideonsbakehouse.com/bakery-menu/",
   "items": [
     {
@@ -463,6 +463,20 @@
       "type": "cake",
       "image": "https://i0.wp.com/gideonsbakehouse.com/wp-content/uploads/2026/11/Lemon-Gingerbread-Cake.webp?resize=1023%2C1280&ssl=1",
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "cake-cinnamon-roll-cake",
+      "name": "Cinnamon Roll Cake",
+      "type": "cake",
+      "image": "https://i0.wp.com/gideonsbakehouse.com/wp-content/uploads/2022/11/GFXR3237.jpg?resize=1080%2C1080&ssl=1",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "cake-turtle-cake",
+      "name": "Turtle Cake",
+      "type": "cake",
+      "image": "https://i0.wp.com/gideonsbakehouse.com/wp-content/uploads/2026/03/TurtleCake24.webp?resize=1080%2C1349&ssl=1",
+      "first_seen": "2027-01-02"
     }
   ]
 }
